@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <!-- Border Gradient -->
+    <linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    
+    <!-- Text Gradients matching splash screenshot -->
+    <linearGradient id="baGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="riGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e40af" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circle with white background (as in the screenshot circular badge) -->
+  <circle cx="100" cy="100" r="90" fill="#ffffff" />
+  
+  <!-- Outer Glow/Gradient Ring -->
+  <circle cx="100" cy="100" r="75" fill="none" stroke="url(#circleGrad)" stroke-width="5" />
+
+  <!-- Logo text -->
+  <g transform="translate(15, 8)">
+    <!-- BA -->
+    <text x="32" y="102" fill="url(#baGrad)" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="34" letter-spacing="-1">BA</text>
+    
+    <!-- Lightning Bolt -->
+    <path d="M 90,65 L 75,100 L 88,100 L 83,122 L 102,88 L 89,88 Z" fill="#10b981" stroke="#ffffff" stroke-width="1.5" />
+    
+    <!-- RI -->
+    <text x="100" y="102" fill="url(#riGrad)" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="34" letter-spacing="-1">RI</text>
+  </g>
+  
+  <!-- Subtext matching official logo -->
+  <text x="100" y="152" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="7.5" letter-spacing="0.2">Battery and Recharge Infrastructure</text>
+</svg>
